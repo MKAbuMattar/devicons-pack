@@ -552,6 +552,22 @@
       "bevy"
     ]
   },
+  "binijs": {
+    "tags": [
+      "framework",
+      "react",
+      "vite",
+      "javascript",
+      "typescript",
+      "web",
+      "development",
+      "frontend"
+    ],
+    "altnames": [
+      "bini",
+      "bini-js"
+    ]
+  },
   "biome": {
     "tags": [
       "linter",
@@ -950,6 +966,16 @@
     ],
     "altnames": []
   },
+  "codewars": {
+    "tags": [
+      "education",
+      "coding",
+      "challenges",
+      "kata",
+      "practice"
+    ],
+    "altnames": []
+  },
   "codex": {
     "tags": [
       "ai",
@@ -969,6 +995,16 @@
       "language"
     ],
     "altnames": []
+  },
+  "cohere": {
+    "tags": [
+      "ai",
+      "llm",
+      "nlp"
+    ],
+    "altnames": [
+      "cohereai"
+    ]
   },
   "composer": {
     "tags": [
@@ -1293,6 +1329,18 @@
       "storage"
     ],
     "altnames": []
+  },
+  "directx": {
+    "tags": [
+      "graphics",
+      "api",
+      "game-development",
+      "microsoft",
+      "windows"
+    ],
+    "altnames": [
+      "microsoft directx"
+    ]
   },
   "discloud": {
     "tags": [
@@ -4712,11 +4760,31 @@
       "robotoperatingsystem"
     ]
   },
+  "rqlite": {
+    "tags": [
+      "database",
+      "sql",
+      "open-source"
+    ],
+    "altnames": [
+      "rqlite.io"
+    ]
+  },
   "rspec": {
     "tags": [
       "ruby",
       "framework",
       "testing"
+    ],
+    "altnames": []
+  },
+  "rstan": {
+    "tags": [
+      "r",
+      "package",
+      "mcmc",
+      "bayesian-inference",
+      "statistics"
     ],
     "altnames": []
   },
@@ -5146,6 +5214,18 @@
       "statistics"
     ],
     "altnames": []
+  },
+  "statuspage": {
+    "tags": [
+      "incident-management",
+      "communication",
+      "monitoring",
+      "atlassian",
+      "uptime"
+    ],
+    "altnames": [
+      "atlassian statuspage"
+    ]
   },
   "stenciljs": {
     "tags": [
@@ -6129,6 +6209,14 @@
     "tags": [
       "linux",
       "vpn"
+    ],
+    "altnames": []
+  },
+  "wireshark": {
+    "tags": [
+      "network",
+      "packet-analyzer",
+      "security"
     ],
     "altnames": []
   },
