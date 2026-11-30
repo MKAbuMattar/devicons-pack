@@ -1,5 +1,5 @@
 {
-  "count": 720,
+  "count": 728,
   "styles": [
     "original",
     "plain",
@@ -998,6 +998,29 @@
       ]
     },
     {
+      "slug": "binijs",
+      "name": "Binijs",
+      "styles": [
+        "original",
+        "plain",
+        "original-wordmark"
+      ],
+      "tags": [
+        "framework",
+        "react",
+        "vite",
+        "javascript",
+        "typescript",
+        "web",
+        "development",
+        "frontend"
+      ],
+      "altnames": [
+        "bini",
+        "bini-js"
+      ]
+    },
+    {
       "slug": "biome",
       "name": "Biome",
       "styles": [
@@ -1715,6 +1738,23 @@
       "altnames": []
     },
     {
+      "slug": "codewars",
+      "name": "Codewars",
+      "styles": [
+        "original",
+        "original-wordmark",
+        "plain-wordmark"
+      ],
+      "tags": [
+        "education",
+        "coding",
+        "challenges",
+        "kata",
+        "practice"
+      ],
+      "altnames": []
+    },
+    {
       "slug": "codex",
       "name": "Codex",
       "styles": [
@@ -1745,6 +1785,26 @@
         "language"
       ],
       "altnames": []
+    },
+    {
+      "slug": "cohere",
+      "name": "Cohere",
+      "styles": [
+        "original",
+        "plain",
+        "line",
+        "original-wordmark",
+        "plain-wordmark",
+        "line-wordmark"
+      ],
+      "tags": [
+        "ai",
+        "llm",
+        "nlp"
+      ],
+      "altnames": [
+        "cohereai"
+      ]
     },
     {
       "slug": "composer",
@@ -2333,6 +2393,23 @@
         "storage"
       ],
       "altnames": []
+    },
+    {
+      "slug": "directx",
+      "name": "Directx",
+      "styles": [
+        "original-wordmark"
+      ],
+      "tags": [
+        "graphics",
+        "api",
+        "game-development",
+        "microsoft",
+        "windows"
+      ],
+      "altnames": [
+        "microsoft directx"
+      ]
     },
     {
       "slug": "discloud",
@@ -8615,6 +8692,22 @@
       ]
     },
     {
+      "slug": "rqlite",
+      "name": "Rqlite",
+      "styles": [
+        "original",
+        "plain"
+      ],
+      "tags": [
+        "database",
+        "sql",
+        "open-source"
+      ],
+      "altnames": [
+        "rqlite.io"
+      ]
+    },
+    {
       "slug": "rspec",
       "name": "Rspec",
       "styles": [
@@ -8629,6 +8722,22 @@
         "ruby",
         "framework",
         "testing"
+      ],
+      "altnames": []
+    },
+    {
+      "slug": "rstan",
+      "name": "Rstan",
+      "styles": [
+        "original",
+        "plain"
+      ],
+      "tags": [
+        "r",
+        "package",
+        "mcmc",
+        "bayesian-inference",
+        "statistics"
       ],
       "altnames": []
     },
@@ -9399,6 +9508,26 @@
         "statistics"
       ],
       "altnames": []
+    },
+    {
+      "slug": "statuspage",
+      "name": "Statuspage",
+      "styles": [
+        "original",
+        "plain",
+        "original-wordmark",
+        "plain-wordmark"
+      ],
+      "tags": [
+        "incident-management",
+        "communication",
+        "monitoring",
+        "atlassian",
+        "uptime"
+      ],
+      "altnames": [
+        "atlassian statuspage"
+      ]
     },
     {
       "slug": "stenciljs",
@@ -11183,6 +11312,21 @@
       "tags": [
         "linux",
         "vpn"
+      ],
+      "altnames": []
+    },
+    {
+      "slug": "wireshark",
+      "name": "Wireshark",
+      "styles": [
+        "original",
+        "plain",
+        "original-wordmark"
+      ],
+      "tags": [
+        "network",
+        "packet-analyzer",
+        "security"
       ],
       "altnames": []
     },
