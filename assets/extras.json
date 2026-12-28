@@ -246,6 +246,19 @@
       "Flink"
     ]
   },
+  "apachehive": {
+    "tags": [
+      "apache",
+      "database",
+      "datawarehouse",
+      "sql",
+      "hadoop",
+      "analytics"
+    ],
+    "altnames": [
+      "hive"
+    ]
+  },
   "apacheignite": {
     "tags": [
       "distributed",
@@ -255,9 +268,27 @@
       "Ignite"
     ]
   },
+  "apachejmeter": {
+    "tags": [
+      "testing",
+      "performance",
+      "load-testing"
+    ],
+    "altnames": [
+      "jmeter"
+    ]
+  },
   "apachekafka": {
     "tags": [
       "streaming",
+      "open-source"
+    ],
+    "altnames": []
+  },
+  "apachesolr": {
+    "tags": [
+      "data",
+      "server",
       "open-source"
     ],
     "altnames": []
@@ -283,6 +314,18 @@
       "platform"
     ],
     "altnames": []
+  },
+  "apiplatform": {
+    "tags": [
+      "framework",
+      "php",
+      "api",
+      "rest",
+      "graphql"
+    ],
+    "altnames": [
+      "api-platform"
+    ]
   },
   "apl": {
     "tags": [
@@ -447,6 +490,20 @@
       "azure logic apps"
     ]
   },
+  "azureopenai": {
+    "tags": [
+      "azure",
+      "openai",
+      "ai",
+      "cloud",
+      "ml",
+      "llm"
+    ],
+    "altnames": [
+      "azure openai",
+      "azure openai service"
+    ]
+  },
   "azuresqldatabase": {
     "tags": [
       "azure",
@@ -484,6 +541,17 @@
       "framework"
     ],
     "altnames": []
+  },
+  "backstage": {
+    "tags": [
+      "platform",
+      "framework",
+      "devops",
+      "open-source"
+    ],
+    "altnames": [
+      "backstage.io"
+    ]
   },
   "ballerina": {
     "tags": [
@@ -540,6 +608,18 @@
     ],
     "altnames": []
   },
+  "betterstack": {
+    "tags": [
+      "observability",
+      "monitoring",
+      "logging",
+      "uptime",
+      "incident-management"
+    ],
+    "altnames": [
+      "better stack"
+    ]
+  },
   "bevyengine": {
     "tags": [
       "game-engine",
@@ -550,6 +630,22 @@
     "altnames": [
       "bevy engine",
       "bevy"
+    ]
+  },
+  "binijs": {
+    "tags": [
+      "framework",
+      "react",
+      "vite",
+      "javascript",
+      "typescript",
+      "web",
+      "development",
+      "frontend"
+    ],
+    "altnames": [
+      "bini",
+      "bini-js"
     ]
   },
   "biome": {
@@ -790,12 +886,42 @@
       "check-mk"
     ]
   },
+  "chocolatey": {
+    "tags": [
+      "package",
+      "manager",
+      "windows"
+    ],
+    "altnames": [
+      "choco"
+    ]
+  },
   "chrome": {
     "tags": [
       "browser"
     ],
     "altnames": [
       "googlechrome"
+    ]
+  },
+  "cilium": {
+    "tags": [
+      "kubernetes",
+      "networking",
+      "security",
+      "observability",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
+  },
+  "circle": {
+    "tags": [
+      "community",
+      "platform"
+    ],
+    "altnames": [
+      "circle-so"
     ]
   },
   "circleci": {
@@ -950,6 +1076,16 @@
     ],
     "altnames": []
   },
+  "codewars": {
+    "tags": [
+      "education",
+      "coding",
+      "challenges",
+      "kata",
+      "practice"
+    ],
+    "altnames": []
+  },
   "codex": {
     "tags": [
       "ai",
@@ -969,6 +1105,16 @@
       "language"
     ],
     "altnames": []
+  },
+  "cohere": {
+    "tags": [
+      "ai",
+      "llm",
+      "nlp"
+    ],
+    "altnames": [
+      "cohereai"
+    ]
   },
   "composer": {
     "tags": [
@@ -998,6 +1144,16 @@
     "altnames": [
       "HashiCorp Consul"
     ]
+  },
+  "containerd": {
+    "tags": [
+      "container",
+      "runtime",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
   },
   "contao": {
     "tags": [
@@ -1071,6 +1227,18 @@
       "cpp"
     ]
   },
+  "crio": {
+    "tags": [
+      "container",
+      "runtime",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": [
+      "cri-o"
+    ]
+  },
   "crystal": {
     "tags": [
       "programming",
@@ -1106,6 +1274,18 @@
       "cascadingstylesheets3"
     ]
   },
+  "cubase": {
+    "tags": [
+      "audio",
+      "daw",
+      "music",
+      "production",
+      "midi"
+    ],
+    "altnames": [
+      "Steinberg Cubase"
+    ]
+  },
   "cucumber": {
     "tags": [
       "framework"
@@ -1136,6 +1316,16 @@
   },
   "d3js": {
     "tags": [],
+    "altnames": []
+  },
+  "dapr": {
+    "tags": [
+      "microservices",
+      "runtime",
+      "cloud-native",
+      "cncf",
+      "distributed"
+    ],
     "altnames": []
   },
   "dart": {
@@ -1271,6 +1461,20 @@
       "Deta Space"
     ]
   },
+  "developmentcontainers": {
+    "tags": [
+      "container",
+      "docker",
+      "development",
+      "specification",
+      "devops"
+    ],
+    "altnames": [
+      "Development Containers",
+      "Dev Containers",
+      "devcontainer"
+    ]
+  },
   "devicon": {
     "tags": [
       "iconset"
@@ -1294,6 +1498,18 @@
     ],
     "altnames": []
   },
+  "directx": {
+    "tags": [
+      "graphics",
+      "api",
+      "game-development",
+      "microsoft",
+      "windows"
+    ],
+    "altnames": [
+      "microsoft directx"
+    ]
+  },
   "discloud": {
     "tags": [
       "cloud",
@@ -1310,6 +1526,17 @@
       "nodejs"
     ],
     "altnames": []
+  },
+  "discordpy": {
+    "tags": [
+      "python",
+      "discord",
+      "api_wrapper",
+      "asyncio"
+    ],
+    "altnames": [
+      "discord.py"
+    ]
   },
   "django": {
     "tags": [],
@@ -1564,6 +1791,28 @@
     ],
     "altnames": []
   },
+  "espressif": {
+    "tags": [
+      "iot",
+      "embedded",
+      "microcontroller"
+    ],
+    "altnames": [
+      "esp32",
+      "esp-idf"
+    ]
+  },
+  "etcd": {
+    "tags": [
+      "database",
+      "key-value",
+      "distributed",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
+  },
   "excalidraw": {
     "tags": [
       "diagram",
@@ -1592,6 +1841,16 @@
   "facebook": {
     "tags": [
       "auth"
+    ],
+    "altnames": []
+  },
+  "falco": {
+    "tags": [
+      "security",
+      "runtime",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
     ],
     "altnames": []
   },
@@ -1626,6 +1885,17 @@
       "rest"
     ],
     "altnames": []
+  },
+  "fediverse": {
+    "tags": [
+      "social",
+      "activitypub",
+      "decentralized",
+      "protocol"
+    ],
+    "altnames": [
+      "ActivityPub"
+    ]
   },
   "fedora": {
     "tags": [
@@ -1693,6 +1963,17 @@
       "programming",
       "language",
       "unix"
+    ],
+    "altnames": []
+  },
+  "fivetran": {
+    "tags": [
+      "data",
+      "etl",
+      "elt",
+      "pipeline",
+      "orchestration",
+      "cloud"
     ],
     "altnames": []
   },
@@ -1767,6 +2048,15 @@
       "programming",
       "language",
       "php"
+    ],
+    "altnames": []
+  },
+  "freebsd": {
+    "tags": [
+      "os",
+      "unix",
+      "server",
+      "open-source"
     ],
     "altnames": []
   },
@@ -1980,6 +2270,17 @@
     ],
     "altnames": []
   },
+  "glpi": {
+    "tags": [
+      "management",
+      "infrastructure",
+      "monitoring",
+      "open-source"
+    ],
+    "altnames": [
+      "glpi-project"
+    ]
+  },
   "gnome": {
     "tags": [
       "desktop-environment",
@@ -2038,6 +2339,19 @@
     ],
     "altnames": []
   },
+  "googleanalytics": {
+    "tags": [
+      "google",
+      "analytics",
+      "telemetry",
+      "monitoring",
+      "web"
+    ],
+    "altnames": [
+      "ga",
+      "ga4"
+    ]
+  },
   "googleappscript": {
     "tags": [
       "google",
@@ -2067,6 +2381,41 @@
     ],
     "altnames": [
       "googlecolaboratory"
+    ]
+  },
+  "googleforms": {
+    "tags": [
+      "google",
+      "forms",
+      "survey",
+      "productivity",
+      "web"
+    ],
+    "altnames": [
+      "Google Forms",
+      "Google Form",
+      "Forms"
+    ]
+  },
+  "goravel": {
+    "tags": [
+      "framework",
+      "go",
+      "web",
+      "open-source"
+    ],
+    "altnames": []
+  },
+  "gorm": {
+    "tags": [
+      "framework",
+      "groovy",
+      "jvm",
+      "database",
+      "orm"
+    ],
+    "altnames": [
+      "Grails GORM"
     ]
   },
   "gradle": {
@@ -2119,6 +2468,16 @@
     ],
     "altnames": []
   },
+  "grav": {
+    "tags": [
+      "cms",
+      "php",
+      "flat-file"
+    ],
+    "altnames": [
+      "gravcms"
+    ]
+  },
   "groovy": {
     "tags": [
       "programming",
@@ -2163,6 +2522,18 @@
       "gruntjs"
     ]
   },
+  "gstreamer": {
+    "tags": [
+      "multimedia",
+      "streaming",
+      "audio",
+      "video",
+      "framework"
+    ],
+    "altnames": [
+      "gst"
+    ]
+  },
   "gulp": {
     "tags": [
       "task-runner",
@@ -2170,6 +2541,16 @@
     ],
     "altnames": [
       "gulpjs"
+    ]
+  },
+  "hack": {
+    "tags": [
+      "language",
+      "php",
+      "hhvm"
+    ],
+    "altnames": [
+      "hacklang"
     ]
   },
   "hadoop": {
@@ -2418,6 +2799,14 @@
       "adobeillustrator"
     ]
   },
+  "imba": {
+    "tags": [
+      "language",
+      "framework",
+      "javascript"
+    ],
+    "altnames": []
+  },
   "inertiajs": {
     "tags": [
       "javascript",
@@ -2488,6 +2877,16 @@
     ],
     "altnames": []
   },
+  "itchio": {
+    "tags": [
+      "game",
+      "game-development",
+      "marketplace"
+    ],
+    "altnames": [
+      "itch.io"
+    ]
+  },
   "jaegertracing": {
     "tags": [
       "monitoring",
@@ -2552,6 +2951,17 @@
     ],
     "altnames": [
       "jestjs"
+    ]
+  },
+  "jellyfin": {
+    "tags": [
+      "multimedia",
+      "streaming",
+      "server",
+      "open-source"
+    ],
+    "altnames": [
+      "Jellyfin"
     ]
   },
   "jenkins": {
@@ -2657,6 +3067,14 @@
       "audio",
       "c++",
       "plugins"
+    ],
+    "altnames": []
+  },
+  "judge0": {
+    "tags": [
+      "tool",
+      "api",
+      "compiler"
     ],
     "altnames": []
   },
@@ -2791,11 +3209,31 @@
     ],
     "altnames": []
   },
+  "kcl": {
+    "tags": [
+      "programming",
+      "language",
+      "devops"
+    ],
+    "altnames": [
+      "kcl-lang"
+    ]
+  },
   "kdeneon": {
     "tags": [
       "linux",
       "operating system",
       "open-source"
+    ],
+    "altnames": []
+  },
+  "kdenlive": {
+    "tags": [
+      "video",
+      "multimedia",
+      "editor",
+      "open-source",
+      "cross-platform"
     ],
     "altnames": []
   },
@@ -2823,6 +3261,16 @@
     "tags": [
       "elastic",
       "dashboard"
+    ],
+    "altnames": []
+  },
+  "knative": {
+    "tags": [
+      "kubernetes",
+      "serverless",
+      "eventing",
+      "cloud-native",
+      "cncf"
     ],
     "altnames": []
   },
@@ -2887,6 +3335,16 @@
     ],
     "altnames": []
   },
+  "kyverno": {
+    "tags": [
+      "kubernetes",
+      "policy",
+      "security",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
+  },
   "labview": {
     "tags": [
       "language"
@@ -2935,6 +3393,29 @@
     ],
     "altnames": []
   },
+  "leaflet": {
+    "tags": [
+      "javascript",
+      "library",
+      "map",
+      "gis"
+    ],
+    "altnames": [
+      "leafletjs",
+      "leaflet.js"
+    ]
+  },
+  "lean4": {
+    "tags": [
+      "language",
+      "functional",
+      "math"
+    ],
+    "altnames": [
+      "lean",
+      "lean-lang"
+    ]
+  },
   "leetcode": {
     "tags": [
       "online-platform",
@@ -2978,6 +3459,16 @@
     ],
     "altnames": []
   },
+  "linkerd": {
+    "tags": [
+      "service-mesh",
+      "proxy",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
+  },
   "linux": {
     "tags": [
       "os"
@@ -2997,6 +3488,20 @@
       "database"
     ],
     "altnames": []
+  },
+  "livekit": {
+    "tags": [
+      "framework",
+      "sdk",
+      "audio",
+      "video",
+      "ai",
+      "networking",
+      "open-source"
+    ],
+    "altnames": [
+      "livekit.io"
+    ]
   },
   "livewire": {
     "tags": [
@@ -3020,6 +3525,15 @@
       "Low Level Virtual Machine"
     ]
   },
+  "locust": {
+    "tags": [
+      "testing",
+      "load-testing",
+      "performance",
+      "python"
+    ],
+    "altnames": []
+  },
   "lodash": {
     "tags": [
       "javascript",
@@ -3031,6 +3545,16 @@
     "tags": [
       "logs",
       "elastic"
+    ],
+    "altnames": []
+  },
+  "longhorn": {
+    "tags": [
+      "kubernetes",
+      "storage",
+      "block-storage",
+      "cloud-native",
+      "cncf"
     ],
     "altnames": []
   },
@@ -3133,6 +3657,12 @@
       "md"
     ]
   },
+  "mastodon": {
+    "tags": [
+      "social"
+    ],
+    "altnames": []
+  },
   "materializecss": {
     "tags": [
       "framework",
@@ -3230,6 +3760,13 @@
     ],
     "altnames": []
   },
+  "metasploit": {
+    "tags": [
+      "security",
+      "penetration-testing"
+    ],
+    "altnames": []
+  },
   "meteor": {
     "tags": [
       "javascript",
@@ -3237,6 +3774,33 @@
     ],
     "altnames": [
       "meteorjs"
+    ]
+  },
+  "micronaut": {
+    "tags": [
+      "java",
+      "jvm",
+      "kotlin",
+      "groovy",
+      "framework",
+      "microservices"
+    ],
+    "altnames": [
+      "micronaut framework"
+    ]
+  },
+  "microsoftentraid": {
+    "tags": [
+      "azure",
+      "cloud",
+      "auth",
+      "security"
+    ],
+    "altnames": [
+      "entraid",
+      "Microsoft Entra ID",
+      "azuread",
+      "Azure Active Directory"
     ]
   },
   "microsoftgraph": {
@@ -3261,6 +3825,14 @@
       "mssql",
       "Microsoft SQL Server"
     ]
+  },
+  "mikrotik": {
+    "tags": [
+      "networking",
+      "router",
+      "hardware"
+    ],
+    "altnames": []
   },
   "minitab": {
     "tags": [
@@ -3644,6 +4216,18 @@
       "HashiCorp Nomad"
     ]
   },
+  "nomi": {
+    "tags": [
+      "ai",
+      "agent",
+      "workbench",
+      "cli",
+      "desktop"
+    ],
+    "altnames": [
+      "withnomi"
+    ]
+  },
   "norg": {
     "tags": [
       "note-taking",
@@ -3739,6 +4323,26 @@
     ],
     "altnames": []
   },
+  "obsidian": {
+    "tags": [
+      "markdown",
+      "notes",
+      "knowledge-base",
+      "documentation"
+    ],
+    "altnames": []
+  },
+  "obsstudio": {
+    "tags": [
+      "streaming",
+      "recording",
+      "video",
+      "broadcasting"
+    ],
+    "altnames": [
+      "obs"
+    ]
+  },
   "ocaml": {
     "tags": [
       "programming",
@@ -3831,6 +4435,14 @@
       "opengraphicslibrary"
     ]
   },
+  "openshift": {
+    "tags": [
+      "cloud",
+      "container",
+      "kubernetes"
+    ],
+    "altnames": []
+  },
   "openstack": {
     "tags": [
       "infrastructure-as-a-service",
@@ -3879,6 +4491,20 @@
     ],
     "altnames": [
       "oracledatabase"
+    ]
+  },
+  "oraclecloudintegrator": {
+    "tags": [
+      "oracle",
+      "cloud",
+      "integration",
+      "api",
+      "enterprise"
+    ],
+    "altnames": [
+      "oic",
+      "oracleintegrationcloud",
+      "oracleintegration"
     ]
   },
   "ory": {
@@ -3932,12 +4558,30 @@
       "payload"
     ]
   },
+  "penpot": {
+    "tags": [
+      "design",
+      "ui",
+      "open-source"
+    ],
+    "altnames": []
+  },
   "perl": {
     "tags": [
       "programming",
       "language"
     ],
     "altnames": []
+  },
+  "pestphp": {
+    "tags": [
+      "php",
+      "framework",
+      "testing"
+    ],
+    "altnames": [
+      "pest"
+    ]
   },
   "pfsense": {
     "tags": [
@@ -4030,6 +4674,17 @@
     ],
     "altnames": []
   },
+  "plausible": {
+    "tags": [
+      "analytics",
+      "metrics",
+      "open-source",
+      "web"
+    ],
+    "altnames": [
+      "Plausible Analytics"
+    ]
+  },
   "playwright": {
     "tags": [
       "testing",
@@ -4109,6 +4764,16 @@
       "blockchain"
     ],
     "altnames": []
+  },
+  "pony": {
+    "tags": [
+      "programming",
+      "language"
+    ],
+    "altnames": [
+      "PonyLang",
+      "ponylang"
+    ]
   },
   "portainer": {
     "tags": [
@@ -4238,6 +4903,14 @@
     ],
     "altnames": []
   },
+  "projectidx": {
+    "tags": [
+      "ide"
+    ],
+    "altnames": [
+      "Project IDX"
+    ]
+  },
   "prolog": {
     "tags": [
       "programming",
@@ -4330,6 +5003,15 @@
     "tags": [
       "jetbrains",
       "editor"
+    ],
+    "altnames": []
+  },
+  "pygame": {
+    "tags": [
+      "python",
+      "game",
+      "gamedev",
+      "library"
     ],
     "altnames": []
   },
@@ -4587,6 +5269,15 @@
     ],
     "altnames": []
   },
+  "recoil": {
+    "tags": [
+      "state-management",
+      "react"
+    ],
+    "altnames": [
+      "recoiljs"
+    ]
+  },
   "rect": {
     "tags": [
       "programming",
@@ -4635,6 +5326,20 @@
     ],
     "altnames": [
       "remix.run"
+    ]
+  },
+  "remixide": {
+    "tags": [
+      "ide",
+      "ethereum",
+      "solidity",
+      "blockchain",
+      "web3",
+      "smart-contracts"
+    ],
+    "altnames": [
+      "Remix IDE",
+      "Remix Ethereum"
     ]
   },
   "render": {
@@ -4704,6 +5409,16 @@
       "rollup.js"
     ]
   },
+  "rook": {
+    "tags": [
+      "storage",
+      "ceph",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
+    ],
+    "altnames": []
+  },
   "ros": {
     "tags": [
       "robotics"
@@ -4712,11 +5427,31 @@
       "robotoperatingsystem"
     ]
   },
+  "rqlite": {
+    "tags": [
+      "database",
+      "sql",
+      "open-source"
+    ],
+    "altnames": [
+      "rqlite.io"
+    ]
+  },
   "rspec": {
     "tags": [
       "ruby",
       "framework",
       "testing"
+    ],
+    "altnames": []
+  },
+  "rstan": {
+    "tags": [
+      "r",
+      "package",
+      "mcmc",
+      "bayesian-inference",
+      "statistics"
     ],
     "altnames": []
   },
@@ -4835,6 +5570,16 @@
       "sklearn"
     ]
   },
+  "scrapy": {
+    "tags": [
+      "python",
+      "framework",
+      "web",
+      "data",
+      "open-source"
+    ],
+    "altnames": []
+  },
   "sdl": {
     "tags": [
       "library",
@@ -4929,6 +5674,16 @@
     ],
     "altnames": []
   },
+  "shipwright": {
+    "tags": [
+      "container",
+      "build",
+      "devops"
+    ],
+    "altnames": [
+      "shipwright-io"
+    ]
+  },
   "shopware": {
     "tags": [
       "cloud",
@@ -4956,6 +5711,16 @@
   "slack": {
     "tags": [
       "chat"
+    ],
+    "altnames": []
+  },
+  "snowflake": {
+    "tags": [
+      "database",
+      "warehouse",
+      "analytics",
+      "cloud",
+      "sql"
     ],
     "altnames": []
   },
@@ -4994,6 +5759,54 @@
       "sonar"
     ]
   },
+  "sonarqubecloud": {
+    "tags": [
+      "tool",
+      "security",
+      "cloud",
+      "code-quality"
+    ],
+    "altnames": [
+      "SonarQube Cloud",
+      "sonarcloud"
+    ]
+  },
+  "sonarqubecommunitybuild": {
+    "tags": [
+      "tool",
+      "security",
+      "code-quality",
+      "open-source"
+    ],
+    "altnames": [
+      "SonarQube Community Build",
+      "SonarQube Community Edition",
+      "sonarqubecommunity"
+    ]
+  },
+  "sonarqubeforide": {
+    "tags": [
+      "tool",
+      "security",
+      "ide",
+      "linter",
+      "code-quality"
+    ],
+    "altnames": [
+      "SonarQube for IDE",
+      "sonarlint"
+    ]
+  },
+  "sonarqubeserver": {
+    "tags": [
+      "tool",
+      "security",
+      "code-quality"
+    ],
+    "altnames": [
+      "SonarQube Server"
+    ]
+  },
   "sourceengine": {
     "tags": [
       "game-engine",
@@ -5016,6 +5829,16 @@
       "package",
       "manager",
       "python",
+      "open-source"
+    ],
+    "altnames": []
+  },
+  "spacy": {
+    "tags": [
+      "nlp",
+      "python",
+      "machine-learning",
+      "library",
       "open-source"
     ],
     "altnames": []
@@ -5095,6 +5918,18 @@
     ],
     "altnames": []
   },
+  "squid": {
+    "tags": [
+      "proxy",
+      "caching",
+      "network",
+      "http"
+    ],
+    "altnames": [
+      "squid-cache",
+      "squidcache"
+    ]
+  },
   "ssh": {
     "tags": [
       "security"
@@ -5146,6 +5981,28 @@
       "statistics"
     ],
     "altnames": []
+  },
+  "statamic": {
+    "tags": [
+      "cms",
+      "php",
+      "laravel"
+    ],
+    "altnames": [
+      "Statamic"
+    ]
+  },
+  "statuspage": {
+    "tags": [
+      "incident-management",
+      "communication",
+      "monitoring",
+      "atlassian",
+      "uptime"
+    ],
+    "altnames": [
+      "atlassian statuspage"
+    ]
   },
   "stenciljs": {
     "tags": [
@@ -5256,6 +6113,12 @@
     ],
     "altnames": []
   },
+  "surveymonkey": {
+    "tags": [
+      "survey"
+    ],
+    "altnames": []
+  },
   "svelte": {
     "tags": [
       "javascript",
@@ -5264,6 +6127,18 @@
     ],
     "altnames": [
       "sveltejs"
+    ]
+  },
+  "svg": {
+    "tags": [
+      "vector",
+      "graphics",
+      "markup",
+      "web",
+      "standard"
+    ],
+    "altnames": [
+      "Scalable Vector Graphics"
     ]
   },
   "svgo": {
@@ -5327,6 +6202,14 @@
       "sv"
     ]
   },
+  "tailscale": {
+    "tags": [
+      "vpn",
+      "networking",
+      "security"
+    ],
+    "altnames": []
+  },
   "tailwindcss": {
     "tags": [
       "css",
@@ -5384,12 +6267,29 @@
     ],
     "altnames": []
   },
+  "teal": {
+    "tags": [
+      "language",
+      "lua"
+    ],
+    "altnames": [
+      "tl"
+    ]
+  },
   "teamcity": {
     "tags": [
       "cicd",
       "build",
       "pipelines",
       "testing"
+    ],
+    "altnames": []
+  },
+  "telegraf": {
+    "tags": [
+      "monitoring",
+      "metrics",
+      "influxdb"
     ],
     "altnames": []
   },
@@ -5412,6 +6312,17 @@
     ],
     "altnames": [
       "temporal.io"
+    ]
+  },
+  "temurin": {
+    "tags": [
+      "java",
+      "jdk",
+      "runtime"
+    ],
+    "altnames": [
+      "eclipse-temurin",
+      "adoptium"
     ]
   },
   "tensorflow": {
@@ -5447,6 +6358,14 @@
     ],
     "altnames": []
   },
+  "testcafe": {
+    "tags": [
+      "testing",
+      "e2e",
+      "automation"
+    ],
+    "altnames": []
+  },
   "testinglibrary": {
     "tags": [
       "testing",
@@ -5470,6 +6389,17 @@
       "typesetting-system",
       "markup",
       "tex"
+    ],
+    "altnames": []
+  },
+  "thanos": {
+    "tags": [
+      "monitoring",
+      "observability",
+      "prometheus",
+      "kubernetes",
+      "cloud-native",
+      "cncf"
     ],
     "altnames": []
   },
@@ -5604,6 +6534,16 @@
       "atlassiantrello"
     ]
   },
+  "trino": {
+    "tags": [
+      "sql",
+      "database",
+      "analytics",
+      "query",
+      "bigdata"
+    ],
+    "altnames": []
+  },
   "trpc": {
     "tags": [
       "typescript",
@@ -5694,6 +6634,14 @@
       "os",
       "open-source",
       "linux"
+    ],
+    "altnames": []
+  },
+  "umami": {
+    "tags": [
+      "analytics",
+      "privacy",
+      "web"
     ],
     "altnames": []
   },
@@ -5809,6 +6757,15 @@
     "altnames": [
       "HashiCorp Vault"
     ]
+  },
+  "vector": {
+    "tags": [
+      "observability",
+      "logs",
+      "metrics",
+      "pipeline"
+    ],
+    "altnames": []
   },
   "veevalidate": {
     "tags": [
@@ -5970,6 +6927,14 @@
     ],
     "altnames": []
   },
+  "vuepress": {
+    "tags": [
+      "static-site-generator",
+      "documentation",
+      "vuejs"
+    ],
+    "altnames": []
+  },
   "vuestorefront": {
     "tags": [
       "framework"
@@ -6005,6 +6970,27 @@
     ],
     "altnames": [
       "vyperlang"
+    ]
+  },
+  "wagtail": {
+    "tags": [
+      "cms",
+      "python",
+      "django"
+    ],
+    "altnames": []
+  },
+  "wails": {
+    "tags": [
+      "go",
+      "golang",
+      "desktop",
+      "framework",
+      "gui",
+      "cross-platform"
+    ],
+    "altnames": [
+      "wails.io"
     ]
   },
   "wakatime": {
@@ -6066,6 +7052,27 @@
     ],
     "altnames": [
       "web3.js"
+    ]
+  },
+  "webcomponents": {
+    "tags": [
+      "web",
+      "standard",
+      "ui"
+    ],
+    "altnames": [
+      "web components",
+      "custom elements"
+    ]
+  },
+  "webdriverio": {
+    "tags": [
+      "testing",
+      "automation",
+      "browser"
+    ],
+    "altnames": [
+      "wdio"
     ]
   },
   "webflow": {
@@ -6132,6 +7139,14 @@
     ],
     "altnames": []
   },
+  "wireshark": {
+    "tags": [
+      "network",
+      "packet-analyzer",
+      "security"
+    ],
+    "altnames": []
+  },
   "wolfram": {
     "tags": [
       "data-science",
@@ -6187,6 +7202,16 @@
       "database"
     ],
     "altnames": []
+  },
+  "xarray": {
+    "tags": [
+      "library",
+      "python",
+      "data-science"
+    ],
+    "altnames": [
+      "Xarray"
+    ]
   },
   "xcode": {
     "tags": [
@@ -6271,6 +7296,13 @@
     ],
     "altnames": []
   },
+  "zabbix": {
+    "tags": [
+      "monitoring",
+      "observability"
+    ],
+    "altnames": []
+  },
   "zed": {
     "tags": [
       "editor",
@@ -6284,6 +7316,17 @@
       "framework"
     ],
     "altnames": []
+  },
+  "zeromq": {
+    "tags": [
+      "messaging",
+      "networking",
+      "protocol",
+      "library"
+    ],
+    "altnames": [
+      "zmq"
+    ]
   },
   "zig": {
     "tags": [
